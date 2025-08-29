@@ -1,0 +1,45 @@
+/* ----- Geral -----*/
+body{
+    background-color: #f8f9fa;
+}
+
+/* ----- Títulos -----*/
+h1{
+    font-weight: bold;
+}
+
+/* ----- Cards -----*/
+.card{
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ----- Botões -----*/
+.btn{
+    border-radius: 8px;
+}
+
+/* ----- Tabela -----*/
+table th, table td{
+    vertical-align: middle;
+}
+table th{
+    background-color: #f1f1f1;
+}
+
+/* ----- Gráficos -----*/
+canvas{
+    max-height: 400px;
+}
+
+/* ----- Formulários -----*/
+.form-control, .form-select{
+    border-radius: 8px;
+}
+
+/* ----- Responsividade Extra -----*/
+@media (max-width: 576px){
+    .btn{
+        margin-bottom: 10px;
+    }
+}
